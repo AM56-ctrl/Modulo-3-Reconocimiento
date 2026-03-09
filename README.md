@@ -10,7 +10,6 @@ Archivos PDF relacionados con libros o documentos sobre Percy Jackson.
 Riesgo:
 No necesariamente es un riesgo. Solo muestra documentos PDF públicos que Google puede indexar.
 
-⸻
 
 2
 
@@ -22,7 +21,6 @@ Páginas que tienen login o paneles de acceso en la URL.
 Riesgo:
 Puede representar un riesgo porque muestra páginas de inicio de sesión, que podrían ser objetivo de ataques si no están bien protegidas.
 
-⸻
 
 3
 
@@ -34,7 +32,6 @@ Directorios abiertos con archivos relacionados con datos de estudiantes.
 Riesgo:
 Sí representa riesgo porque puede exponer información sensible si los directorios están mal configurados.
 
-⸻
 
 4
 
